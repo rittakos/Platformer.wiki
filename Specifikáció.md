@@ -1,3 +1,5 @@
+A ják követelményei és elvárások a kész játékkal szembe.
+
 ## Koncepció
 
 A játék egy oldalnézeti platformer játék. Véletlenszerűen generált pályával, akadályokkal és ellenfelekkel. A cél, hogy a kiindulási állapotból eljussunk a célba, az ellenfelek és csapdák elkerülésével.
