@@ -22,3 +22,5 @@ A játék egy oldalnézeti platformer játék. Véletlenszerűen generált pály
   - Csapdák, érintkezéssel "ölnek"
   - Leesés "öl"
   - Van cél mező
+
+Az említett követelmények mellett szeretnék törkedni a játék logikus működésére és kényelmes használatára.
